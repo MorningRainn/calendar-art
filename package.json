@@ -1,0 +1,20 @@
+{
+  "name": "rain-garden-focus",
+  "version": "1.0.0",
+  "description": "雨庭 · 本地番茄钟、日历规划与自然声混音",
+  "private": true,
+  "author": "MorningRainn",
+  "license": "MIT",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.cjs",
+    "test:desktop": "node tests/desktop.cjs",
+    "pack": "node tools/portable.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "lucide": "1.91.0",
+    "playwright": "1.66.0"
+  }
+}
